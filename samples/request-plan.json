@@ -1,0 +1,21 @@
+{
+  "serviceName": "inventory-api",
+  "status": "pending-approval",
+  "executionPerformed": false,
+  "policies": [
+    { "id": "valid-name", "status": "pass" },
+    { "id": "unique-name", "status": "pass" },
+    { "id": "known-template", "status": "pass" },
+    { "id": "known-owner", "status": "pass" },
+    { "id": "allowed-region", "status": "pass" },
+    { "id": "tier-zero-owner", "status": "pass" }
+  ],
+  "plan": [
+    { "order": 1, "title": "Register catalog metadata", "executionMode": "simulation-only" },
+    { "order": 2, "title": "Render the golden path", "executionMode": "simulation-only" },
+    { "order": 3, "title": "Attach delivery evidence", "executionMode": "simulation-only" },
+    { "order": 4, "title": "Register reliability baseline", "executionMode": "simulation-only" },
+    { "order": 5, "title": "Verify platform policy", "executionMode": "simulation-only" },
+    { "order": 6, "title": "Human approval gate", "executionMode": "simulation-only" }
+  ]
+}

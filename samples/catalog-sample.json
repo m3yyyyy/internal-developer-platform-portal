@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-08-31T12:00:00Z",
+  "mode": "synthetic-local-fixture",
+  "services": [
+    {
+      "id": "svc-checkout-api",
+      "name": "checkout-api",
+      "ownerTeamId": "team-payments",
+      "lifecycle": "production",
+      "tier": "1",
+      "dependsOn": ["svc-identity-gateway"],
+      "evidence": {
+        "catalog": "complete",
+        "ci": "complete",
+        "observability": "complete",
+        "security": "complete",
+        "cost": "complete"
+      }
+    },
+    {
+      "id": "svc-legacy-reporter",
+      "name": "legacy-reporter",
+      "ownerTeamId": null,
+      "lifecycle": "deprecated",
+      "tier": "3",
+      "dependsOn": ["svc-analytics-pipeline"],
+      "evidence": {
+        "catalog": "complete",
+        "ci": "complete",
+        "observability": "missing",
+        "security": "complete",
+        "cost": "complete"
+      }
+    }
+  ]
+}

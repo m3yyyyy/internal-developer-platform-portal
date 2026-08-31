@@ -1,0 +1,16 @@
+services:
+  portal:
+    build: .
+    ports:
+      - "4600:4600"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 4600
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
