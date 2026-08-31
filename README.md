@@ -4,6 +4,8 @@
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square) ![React](https://img.shields.io/badge/React-19-149eca?style=flat-square) ![Node](https://img.shields.io/badge/Node.js-22-43853d?style=flat-square) ![Safety](https://img.shields.io/badge/execution-simulation_only-635bff?style=flat-square)
 
+[**Open the live demo**](https://internal-developer-platform-portal.onrender.com/) · [Health API](https://internal-developer-platform-portal.onrender.com/api/health) · [Five-minute demo guide](docs/DEMO.md)
+
 ![Orbit Platform overview](docs/screenshots/platform-overview.png)
 
 ## Why this project
